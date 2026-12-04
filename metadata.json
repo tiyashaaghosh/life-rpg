@@ -1,0 +1,8 @@
+{
+  "name": "Hearthbound",
+  "description": "A life worth adventuring - A 3D voxel RPG realm where real-life habits and quests evolve your world, unlock landmarks, and level up your character.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
