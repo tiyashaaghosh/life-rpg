@@ -1,3 +1,10 @@
+🌱 Project Vision
+
+Life RPG aims to make everyday campus life more structured, engaging, and rewarding.
+
+By combining scheduling with gamification, the project explores how routine academic tasks can become interactive experiences through quests, progress tracking, and a sense of achievement.
+
+The goal: Turn everyday productivity into a game worth playing.
 Life RPG — Turn Your Life Into a Game
 
 Life RPG is a gamified productivity platform that transforms everyday activities into an interactive role-playing experience. It encourages users to build habits, complete real-world tasks, and track personal growth through quests, rewards, and character progression.
